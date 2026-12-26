@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Burak Guven, Software Development Engineer in Test</title>
+<meta name="description" content="Burak Guven is an SDET in New Jersey with 8+ years of experience in Java test automation for APIs, Kafka and Pub/Sub workflows, and cloud services.">
+<meta property="og:title" content="Burak Guven, Software Development Engineer in Test">
+<meta property="og:description" content="Java test automation for APIs, event-driven systems and cloud services.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23173b35'/><path d='M8 17l5 5L24 10' fill='none' stroke='%23fff' stroke-width='3.5'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f5f7f6;--panel:#fff;--ink:#14211e;--soft:#51615c;--line:#d5dedb;--brand:#17574b;--on-brand:#fff;--pass:#187a55;--fail:#b83a2e;--wait:#c3d0cc}
+@media(prefers-color-scheme:dark){:root{--bg:#101816;--panel:#17211e;--ink:#e8efec;--soft:#a0b0ab;--line:#2c3a36;--brand:#8ad3bf;--on-brand:#0d1a17;--pass:#62cc9b;--fail:#f08a7c;--wait:#3b4c47}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Schibsted Grotesk",system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+a{color:var(--brand);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:4px}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+h1,h2,h3{line-height:1.15;text-wrap:balance}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0}
+.top strong{font-size:1.125rem;white-space:nowrap}
+.top nav{display:flex;gap:24px}
+.top nav a{color:var(--soft);text-decoration:none;padding:8px 0}
+.top nav a:hover{color:var(--ink);text-decoration:underline}
+.hero{padding:72px 0 64px}
+h1{font-size:clamp(2.25rem,6vw,4rem);font-weight:700;letter-spacing:-.03em;max-width:17ch}
+.lede{font-size:1.25rem;color:var(--soft);max-width:58ch;margin-top:24px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);font:inherit;font-weight:500;text-decoration:none;cursor:pointer}
+.btn:hover{border-color:var(--brand)}
+.btn.main{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+h2{font-size:1.75rem;letter-spacing:-.02em}
+.intro{color:var(--soft);max-width:62ch;margin-top:12px}
+.demo{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:28px;margin-top:32px}
+.lane+.lane{margin-top:28px}
+.lane-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.lane-head h3{font-size:1.0625rem}
+.verdict{font-weight:500;color:var(--soft)}
+.verdict.pass{color:var(--pass)}.verdict.fail{color:var(--fail)}
+.track{position:relative;height:36px;margin-top:10px;background:var(--bg);border-radius:6px;overflow:hidden}
+.fill{position:absolute;inset:0 auto 0 0;width:0;background:var(--wait)}
+.tick{position:absolute;top:0;bottom:0;width:2px;margin-left:-2px;background:var(--soft)}
+.tick.pass{background:var(--pass);width:4px;margin-left:-4px}.tick.fail{background:var(--fail);width:4px;margin-left:-4px}
+.axis{position:relative;height:52px;margin-top:8px;color:var(--soft);font-size:.875rem}
+.axis span{position:absolute}
+.axis .end{right:0}
+#arrival{top:24px;left:var(--p);transform:translateX(calc(var(--p) * -1));color:var(--ink);font-weight:500;white-space:nowrap}
+#arrival::before{content:"";position:absolute;left:var(--p);bottom:100%;height:16px;border-left:2px solid var(--ink)}
+.demo-foot{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:20px}
+#tally{color:var(--soft);flex:1 1 260px}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:36px 56px;margin-top:36px}
+.work h3{font-size:1.1875rem}
+.work p{color:var(--soft);margin-top:8px}
+.job{display:grid;grid-template-columns:220px 1fr;gap:8px 40px;padding:32px 0}
+.job+.job{border-top:1px solid var(--line)}
+.job:last-child{padding-bottom:0}
+.when{color:var(--soft);font-variant-numeric:tabular-nums}
+.job h3{font-size:1.25rem}
+.role{color:var(--soft)}
+.job ul{padding-left:1.1em;margin-top:14px;max-width:66ch}
+.job li+li{margin-top:8px}
+.post-sum{margin-top:8px}
+.skills{margin-top:28px}
+.skills div{display:grid;grid-template-columns:220px 1fr;gap:4px 40px;padding:14px 0}
+.skills div+div{border-top:1px solid var(--line)}
+.skills dt{font-weight:700}
+.contact p{max-width:52ch;color:var(--soft);margin-top:12px}
+footer{padding:32px 0 48px;color:var(--soft);font-size:.9375rem;border-top:1px solid var(--line)}
+@media(max-width:720px){
+ .wrap{padding:0 20px}.hero{padding:40px 0 48px}section{padding:48px 0}
+ .top{flex-wrap:wrap;gap:4px 16px}.top nav{gap:20px}.demo{padding:20px}
+ .work,.job,.skills div{grid-template-columns:1fr}.work{gap:28px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.demo-section,.top nav{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><strong>Burak Guven</strong>
+<nav aria-label="Main"><a href="#issues">Issues</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+<main>
+<div class="hero">
+<h1>I test systems that don’t answer right away.</h1>
+<p class="lede">I’m a Software Development Engineer in Test with 8+ years of experience. I build Java automation for APIs, Kafka and Pub/Sub workflows, and cloud services. Based in New Jersey, currently at impact.com.</p>
+<div class="actions">
+<a class="btn" href="https://www.linkedin.com/in/guvenburak/">LinkedIn</a>
+<a class="btn" href="https://github.com/gvnburak">GitHub</a>
+<a class="btn" href="mailto:burak.guven@zohomail.com">Email me</a>
+</div>
+</div>
+
+<section class="demo-section" aria-labelledby="demo-h">
+<h2 id="demo-h">Why async tests go flaky</h2>
+<p class="intro">A test publishes an event, and the result shows up whenever the system gets to it. Waiting a fixed three seconds is a guess. Polling for the right result, with a time limit, is not. Run it a few times.</p>
+<div class="demo">
+<div class="lane"><div class="lane-head"><h3>Fixed wait: sleep 3 s, then check</h3><span class="verdict" id="v0"></span></div><div class="track" id="t0"></div></div>
+<div class="lane"><div class="lane-head"><h3>Polling: check every 0.5 s, up to 6 s</h3><span class="verdict" id="v1"></span></div><div class="track" id="t1"></div></div>
+<div class="axis" aria-hidden="true"><span>0 s</span><span class="end">6 s</span><span id="arrival"></span></div>
+<div class="demo-foot"><button class="btn main" id="run" type="button">Run the test</button><p id="tally" aria-live="polite"></p></div>
+</div>
+</section>
+
+<section aria-labelledby="work-h">
+<h2 id="work-h">What I work on</h2>
+<div class="work">
+<div><h3>API and event-driven testing</h3><p>End-to-end checks that follow a request through REST APIs, Kafka or Pub/Sub messages, database state and the UI, including duplicates, ordering and negative cases.</p></div>
+<div><h3>Pipelines people can trust</h3><p>GitHub Actions and Jenkins pipelines with parallel runs, scheduled regressions and results you can act on. When a test is flaky, I find out why.</p></div>
+<div><h3>Debugging past the test</h3><p>I trace failures through services, logs and SQL data. When the fix is small, I make it in the production Java code and take it through review.</p></div>
+<div><h3>AI-assisted engineering</h3><p>Custom AI agent workflows for test development, code review and root-cause analysis, using Claude, GitHub Copilot and MCP.</p></div>
+</div>
+</section>
+
+<section id="issues" aria-labelledby="is-h">
+<h2 id="is-h">The Failing Test</h2>
+<p class="intro">Short notes on test automation and what test results really tell you.</p>
+<article class="job"><p class="when">Issue #1<br><time datetime="2026-12-26">Dec 26, 2026</time></p><div><h3><a href="issues/passing-tests/">A passing test proves less than you think</a></h3><p class="role post-sum">Three questions I ask before accepting a test, whoever or whatever wrote it.</p></div></article>
+</section>
+
+<section id="experience" aria-labelledby="exp-h">
+<h2 id="exp-h">Experience</h2>
+<article class="job"><p class="when">Sep 2023 – Present</p><div><h3>impact.com</h3><p class="role">QA Engineer II</p><ul>
+<li>Own the Java automation frameworks for the Tracking platform: clicks, conversions, attribution, consent, redirects, imports and browser tags.</li>
+<li>Automate Google Cloud Storage processing with the Java SDK, from file upload to validating the generated summaries.</li>
+<li>Review automation written by developers and QA engineers, and advise on test strategy and release risk.</li>
+<li>Support deployments and post-release checks with Datadog, Grafana and PostHog.</li></ul></div></article>
+<article class="job"><p class="when">May 2022 – Sep 2023</p><div><h3>Vida Health</h3><p class="role">QA Engineer</p><ul>
+<li>Developed and maintained automated test suites for healthcare and mental health software.</li>
+<li>Coordinated release validation and guided quality work with an offshore QA team.</li></ul></div></article>
+<article class="job"><p class="when">Aug 2019 – May 2022</p><div><h3>Prudential</h3><p class="role">QA Engineer</p><ul>
+<li>Developed and extended Java, Selenium WebDriver and TestNG tests within Agile delivery teams.</li>
+<li>Turned user stories into repeatable regression checks, tracked coverage gaps and investigated failures.</li></ul></div></article>
+<article class="job"><p class="when">Aug 2018 – Aug 2019</p><div><h3>Blink Health</h3><p class="role">QA Engineer</p><ul>
+<li>Automated web and API regression scenarios with Selenium, Cucumber, REST Assured and Postman.</li>
+<li>Maintained Jenkins CI jobs and Maven builds.</li></ul></div></article>
+</section>
+
+<section id="skills" aria-labelledby="sk-h">
+<h2 id="sk-h">Skills</h2>
+<dl class="skills">
+<div><dt>Languages</dt><dd>Java, SQL, JavaScript</dd></div>
+<div><dt>Test frameworks</dt><dd>REST Assured, TestNG, JUnit, Cucumber/Gherkin, Selenium WebDriver, Selenide, Playwright, Cypress</dd></div>
+<div><dt>Backend and cloud</dt><dd>REST APIs, Kafka, Google Cloud Pub/Sub, Google Cloud Storage, JDBC</dd></div>
+<div><dt>Delivery</dt><dd>GitHub Actions, Jenkins, Maven, Git, Postman, Sauce Labs, Selenium Grid, Jira</dd></div>
+<div><dt>Monitoring</dt><dd>Datadog, Grafana, PostHog</dd></div>
+<div><dt>AI tooling</dt><dd>Claude, GitHub Copilot, custom agents and skills, Model Context Protocol</dd></div>
+</dl>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="ct-h">
+<h2 id="ct-h">Get in touch</h2>
+<p>Questions about test automation? Email is the best way to reach me: <a href="mailto:burak.guven@zohomail.com">burak.guven@zohomail.com</a></p>
+<div class="actions"><a class="btn" href="https://www.linkedin.com/in/guvenburak/">LinkedIn</a></div>
+</section>
+</main>
+<footer>Burak Guven, New Jersey</footer>
+</div>
+<script>
+(() => {
+  const MAX = 6, SLEEP = 3, STEP = .5, SPEED = 2.2; // simulated seconds per real second
+  const $ = id => document.getElementById(id), pct = s => s / MAX * 100 + '%';
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let runs = 0, sleepPassed = 0;
+  function draw(arrival, now) {
+    const pollEnd = Math.ceil(arrival / STEP) * STEP;
+    [[SLEEP, [SLEEP], arrival <= SLEEP], [pollEnd, Array.from({length: pollEnd / STEP}, (_, i) => (i + 1) * STEP), true]].forEach(([end, checks, ok], i) => {
+      const track = $('t' + i), v = $('v' + i), done = now >= end;
+      track.innerHTML = '<div class="fill" style="width:' + pct(Math.min(now, end)) + '"></div>' +
+        checks.filter(c => c <= now).map(c => '<div class="tick ' + (c === end ? (ok ? 'pass' : 'fail') : '') + '" style="left:' + pct(c) + '"></div>').join('');
+      v.className = 'verdict' + (done ? (ok ? ' pass' : ' fail') : '');
+      v.textContent = !done ? 'Waiting…' : ok ? 'Passed at ' + end.toFixed(1) + ' s' : 'Failed at ' + end.toFixed(1) + ' s, result not there yet';
+    });
+    const a = $('arrival');
+    a.hidden = now < arrival; a.style.setProperty('--p', pct(arrival));
+    a.textContent = 'Result at ' + arrival.toFixed(1) + ' s';
+  }
+  function finish(arrival) {
+    draw(arrival, MAX); runs++; if (arrival <= SLEEP) sleepPassed++;
+    $('tally').textContent = 'Same system, ' + runs + (runs === 1 ? ' run' : ' runs') + '. Fixed wait passed ' + sleepPassed + ' of ' + runs + ', polling passed ' + runs + ' of ' + runs + '.';
+    $('run').disabled = false;
+  }
+  $('run').addEventListener('click', () => {
+    const arrival = Math.round((.6 + Math.random() * 4.8) * 10) / 10;
+    if (reduced) return finish(arrival);
+    $('run').disabled = true;
+    const stop = Math.max(SLEEP, Math.ceil(arrival / STEP) * STEP), t0 = performance.now();
+    requestAnimationFrame(function frame(t) {
+      const now = Math.max(0, (t - t0) / 1000 * SPEED);
+      if (now >= stop) return finish(arrival);
+      draw(arrival, now); requestAnimationFrame(frame);
+    });
+  });
+  finish(3.8);
+})();
+</script>
+</body>
+</html>
